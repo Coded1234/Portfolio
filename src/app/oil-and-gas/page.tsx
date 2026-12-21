@@ -20,7 +20,7 @@ const operations = [
     name: "Storage & Handling",
     type: "Operational Reliability",
     desc: "Careful storage and handling practices help preserve fuel quality while keeping supply dependable across every stage of the distribution chain.",
-    image: "/images/oil-and-gas/fuel-storage-tanks.jpg",
+    image: "/images/oil-and-gas/fuel-storage-tanks.jpeg",
   },
   {
     name: "Transport & Logistics",
