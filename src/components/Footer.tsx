@@ -10,8 +10,8 @@ export default function Footer() {
           {/* Brand Col */}
           <div className="flex flex-col">
             <div className="flex items-center gap-2 mb-6">
-              <div className="w-9 h-9 flex items-center justify-center rounded-xl text-white bg-white/10 border border-white/10">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-5 h-5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /></svg>
+              <div className="w-9 h-9 flex items-center justify-center rounded-xl bg-white overflow-hidden border border-white/10">
+                <img src="/images/brand/logo.png" alt="Happy Boy Logo" className="w-full h-full object-contain p-0.5" />
               </div>
               <span className="text-base font-bold tracking-[0.18em] uppercase text-white">
                 HAPPY BOY
@@ -97,11 +97,6 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 text-xs text-slate-400">
           <p>© {new Date().getFullYear()} Happy Boy Company Limited. All rights reserved.</p>
-          <div className="flex flex-wrap gap-x-6 gap-y-2">
-            <Link href="#" className="hover:text-gray-900 transition-colors">Privacy Policy</Link>
-            <Link href="#" className="hover:text-gray-900 transition-colors">Terms of Service</Link>
-            <Link href="#" className="hover:text-gray-900 transition-colors">Sitemap</Link>
-          </div>
         </div>
       </div>
     </footer>

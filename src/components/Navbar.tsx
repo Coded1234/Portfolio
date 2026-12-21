@@ -50,8 +50,8 @@ export default function Navbar() {
         <div className="flex items-center gap-3 min-h-10 md:grid md:min-h-10 md:grid-cols-[1fr_auto_1fr] md:items-center">
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center gap-2 min-w-0 md:justify-self-start">
-            <div className="w-9 h-9 flex items-center justify-center rounded-xl bg-[#122033] text-white shadow-sm">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" /></svg>
+            <div className="w-9 h-9 flex items-center justify-center rounded-xl bg-white overflow-hidden shadow-sm border border-slate-200/70">
+              <img src="/images/brand/logo.png" alt="Happy Boy Logo" className="w-full h-full object-contain p-0.5" />
             </div>
             <Link href="/" className="text-sm sm:text-base font-bold tracking-[0.18em] text-[#122033] uppercase truncate">
               HAPPY BOY
